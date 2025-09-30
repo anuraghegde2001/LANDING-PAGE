@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page Development Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <h1 class="header__title">Landing Page Development Guide</h1>
+                <p class="header__subtitle">Master responsive landing pages with Webflow, HTML/CSS/JS, or MERN Stack</p>
+            </div>
+            
+            <!-- Navigation Tabs -->
+            <nav class="nav-tabs" role="tablist">
+                <button class="nav-tab active" data-tab="webflow" role="tab" aria-selected="true">
+                    <span class="nav-tab__icon">🎨</span>
+                    <span class="nav-tab__text">Webflow + Figma</span>
+                </button>
+                <button class="nav-tab" data-tab="html-css-js" role="tab" aria-selected="false">
+                    <span class="nav-tab__icon">💻</span>
+                    <span class="nav-tab__text">HTML/CSS/JS</span>
+                </button>
+                <button class="nav-tab" data-tab="mern" role="tab" aria-selected="false">
+                    <span class="nav-tab__icon">⚡</span>
+                    <span class="nav-tab__text">MERN Stack</span>
+                </button>
+            </nav>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="layout">
+                <!-- Main Content Area -->
+                <section class="content">
+                    <!-- Progress Indicator -->
+                    <div class="progress-indicator">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">0/5 steps completed</span>
+                    </div>
+
+                    <!-- Tab Panels -->
+                    <div class="tab-panel active" id="webflow" role="tabpanel">
+                        <div class="approach-header">
+                            <h2>Webflow Approach with Figma</h2>
+                            <p>Convert Figma designs to responsive landing pages using Webflow's visual development platform</p>
+                        </div>
+                        <div class="steps-container" data-approach="webflow"></div>
+                    </div>
+
+                    <div class="tab-panel" id="html-css-js" role="tabpanel">
+                        <div class="approach-header">
+                            <h2>HTML/CSS/JavaScript Approach</h2>
+                            <p>Build responsive landing pages from scratch with clean, semantic code</p>
+                        </div>
+                        <div class="steps-container" data-approach="html-css-js"></div>
+                    </div>
+
+                    <div class="tab-panel" id="mern" role="tabpanel">
+                        <div class="approach-header">
+                            <h2>MERN Stack Implementation</h2>
+                            <p>Full-stack solution with MongoDB, Express.js, React, and Node.js</p>
+                        </div>
+                        <div class="steps-container" data-approach="mern"></div>
+                    </div>
+                </section>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar__content">
+                        <h3>Feature Comparison</h3>
+                        <div class="feature-cards" id="featureCards">
+                            <!-- Feature cards will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <section class="best-practices">
+                <h2>Best Practices & Tips</h2>
+                <div class="practices-grid">
+                    <div class="practice-category">
+                        <h3>Responsive Design</h3>
+                        <ul>
+                            <li>Mobile-first approach</li>
+                            <li>Flexible grid systems</li>
+                            <li>Optimized images and media</li>
+                            <li>Touch-friendly interface elements</li>
+                            <li>Cross-browser compatibility testing</li>
+                        </ul>
+                    </div>
+                    <div class="practice-category">
+                        <h3>Performance</h3>
+                        <ul>
+                            <li>Code splitting and lazy loading</li>
+                            <li>Image compression and WebP format</li>
+                            <li>CSS and JavaScript minification</li>
+                            <li>Content delivery network (CDN) usage</li>
+                            <li>Caching strategies implementation</li>
+                        </ul>
+                    </div>
+                    <div class="practice-category">
+                        <h3>Accessibility</h3>
+                        <ul>
+                            <li>Semantic HTML structure</li>
+                            <li>ARIA attributes for screen readers</li>
+                            <li>Keyboard navigation support</li>
+                            <li>High contrast color ratios</li>
+                            <li>Alternative text for images</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 Landing Page Development Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
